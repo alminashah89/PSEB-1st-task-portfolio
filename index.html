@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+
+    <!-- CSS FILE LINK -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============ NAVBAR ============ -->
+    <header class="navbar">
+        <div class="logo">Almina<span>.</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <p class="role">UI/UX Designer</p>
+
+            <h1>Hi, I'm <span>Almina shah</span></h1>
+            <h1> UI/UX AND Website Developer</h1>
+        </div>
+
+        <div class="hero-img">
+            <!-- Temporary placeholder — replace with your photo later -->
+            <img src="pic_2.png" alt="profile">
+        </div>
+    </section>
+    <!-- ============ ABOUT SECTION ============ -->
+<section id="about" class="about-section">
+
+    <div class="about-container">
+
+        <!-- LEFT IMAGE CARD -->
+        <div class="about-img-card">
+            <img src="main.png" alt="profile-pic">
+        </div>
+
+        <!-- RIGHT CONTENT -->
+        <div class="about-content">
+            <h2>About Me</h2>
+            <p>
+                UI/UX Designer & Frontend Developer. I’m passionate about creating beautiful, user-centered digital experiences. From wireframes to production-ready code, I bring ideas to life with attention to every detail.
+            </p>
+
+            <!-- TAB BUTTONS -->
+            <div class="about-tabs">
+                <button class="tab-btn active" data-tab="skills">Skills</button>
+                <button class="tab-btn" data-tab="experience">Experience</button>
+                <button class="tab-btn" data-tab="education">Education</button>
+            </div>
+
+            <!-- TAB CONTENTS -->
+            <div id="skills" class="tab-content active">
+                <h3>My Skills</h3>
+                <p>HTML, CSS, JavaScript, React, UI/UX Design...</p>
+            </div>
+
+            <div id="experience" class="tab-content">
+                <h3>Experience</h3>
+                <p>Worked at XYZ Company as a Frontend Developer, 2022–2025...</p>
+            </div>
+
+            <div id="education" class="tab-content">
+                <h3>Education</h3>
+                <p>Bachelor's in Computer Science, ABC University...</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section with Dark Background -->
+<section id="services" style="padding:50px; background-color:#313030;">
+  <div class="container">
+    <h2 style="text-align:center; margin-bottom:40px; color:#fff;">My Services</h2>
+    
+    <div class="services-grid">
+      <!-- Service 1 -->
+      <div class="service-card" data-aos="fade-up">
+        <i class="fas fa-pencil-ruler service-icon"></i>
+        <h3>UI/UX Design</h3>
+        <p>Create clean, modern, and user-friendly designs for web and mobile apps.</p>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+        <i class="fas fa-code service-icon"></i>
+        <h3>Frontend Development</h3>
+        <p>Build responsive, interactive, and high-performance websites using HTML, CSS, JS & React.</p>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+        <i class="fas fa-robot service-icon"></i>
+        <h3>AI Website Builder</h3>
+        <p>Develop AI-powered tools to generate websites automatically with minimal effort.</p>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+        <i class="fas fa-brain service-icon"></i>
+        <h3>AI Agent Builder</h3>
+        <p>Create smart AI agents for automation, chatbots, and custom tasks.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Font Awesome for icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+<!-- Simple Scroll Animation Script -->
+<script>
+function animateOnScroll() {
+  const elements = document.querySelectorAll('[data-aos]');
+  const windowBottom = window.innerHeight + window.scrollY;
+
+  elements.forEach(el => {
+    if (windowBottom > el.offsetTop + 50) {
+      el.classList.add('aos-animate');
+    }
+  });
+}
+
+window.addEventListener('scroll', animateOnScroll);
+window.addEventListener('load', animateOnScroll);
+</script>
+
+<!-- My Work Section -->
+<section id="my-work" style="padding:50px; background-color:#141414;">
+  <div class="container">
+    <h2 style="text-align:center; margin-bottom:50px; color:#fff;">My Work</h2>
+
+    <div class="projects-grid">
+      <!-- Project 1 -->
+      <div class="project-card">
+        <div class="project-image" style="background-image:url('pro\ 1.PNG');"></div>
+        <div class="project-info">
+          <h3>Smart Investment Website (Real-Time Project)</h3>
+          <p>Developed an interactive smart investment platform using HTML, CSS, JS, MongoDB, and MySQL. Implemented API integrations and real-time user data tracking.</p>
+          <a href="https://savelifeecomservice.com/" target="_blank" class="project-btn">See More</a>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <div class="project-image" style="background-image:url('pro\ 2.PNG');"></div>
+        <div class="project-info">
+          <h3>E-Commerce WordPress Website</h3>
+          <p>Created a responsive e-commerce store using WordPress and advanced plugins. Integrated secure checkout and product management.</p>
+          <a href="https://affinigrow.com/" target="_blank" class="project-btn">See More</a>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card">
+        <div class="project-image" style="background-image:url('pro\ 3.PNG');"></div>
+        <div class="project-info">
+          <h3>Qadeem Traders and Marketing Website</h3>
+          <p>Developed a modern business website using HTML, CSS, and JavaScript. Features interactive elements and clean responsive design.</p>
+          <a href="#" target="_blank" class="project-btn">See More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Contact Me Section -->
+<section id="contact" style="padding:50px; background-color:#111; color:#fff;">
+  <div class="container">
+    <h2 style="text-align:center; margin-bottom:50px;">Contact Me</h2>
+    
+    <div class="contact-grid">
+      <!-- Left Side: Contact Info -->
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <p>Email: <a href="mailto:shahalmeena455@gmail.com" style="color:#00bfff;">shahalmeena455@gmail.com</a></p>
+        <p>Phone: <a href="tel:+923158824854" style="color:#00bfff;">+92 315 882 4854</a></p>
+        <p>Location: Quetta, Pakistan</p>
+      </div>
+
+      <!-- Right Side: Contact Form -->
+      <div class="contact-form">
+        <form id="contactForm">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="email" placeholder="Your Email" required>
+          <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Optional JS for form submission -->
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  alert('Thank you! Your message has been submitted.');
+  this.reset();
+});
+</script>
+
+
+</body>
+</html>
